@@ -1,0 +1,19 @@
+[package]
+name = "consol"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name="demorgan"
+path= "src/bin/demorgan.rs"
+
+[[bin]]
+name="arithmetic"
+path= "src/bin/arithmetic.rs"
+
+[[bin]]
+name="sudoku"
+path= "src/bin/sudoku.rs"
+
+[dependencies]
+z3 = "0.18.2"
