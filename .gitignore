@@ -1,1 +1,6 @@
 /target
+/.idea/.gitignore
+/.idea/aws.xml
+/.idea/consol.iml
+/.idea/modules.xml
+/.idea/vcs.xml
